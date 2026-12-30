@@ -1,13 +1,8 @@
-# Skills
+# Guru Jago AI
 
-Kumpulan skill Claude dan AI Agent untuk dipakai ulang. Setiap folder di `skills/` adalah satu skill dengan `SKILL.md`, folder `scripts/`, dan folder `references/` bila perlu.
+Skill AI siap pakai untuk guru Indonesia: menyusun modul ajar, membuat soal, memeriksa jawaban, sampai mengurus administrasi. Unduh, pasang di Claude, ChatGPT, atau Gemini, lalu sesuaikan dengan kelas Anda.
 
-## Daftar skill
-
-| Skill | Deskripsi |
-|---|---|
-| [konten-instagram-natural](skills/konten-instagram-natural) | Membuat konten Instagram (Reels, Stories, carousel, caption) yang natural dan otentik: hook 3 detik, storytelling personal, daily footage, dan editing yang tidak tampak diedit. |
-| [remotion-cutout-explainer](skills/remotion-cutout-explainer) | Membuat video animasi explainer bergaya kliping kertas (*paper cutout*) lucu dengan Remotion.dev (React), pemrosesan aset stiker fisik, tipografi Comic Sans, Voice Over Gemini TTS (`gemini-3.8-flash-tts`), SFX komik sintetis, dan layout safe zone Instagram Reels. |
+Disusun oleh [Eudeka](https://eudeka.id).
 
 ## 100 Skill Guru
 
@@ -56,6 +51,13 @@ Skill diuji di Claude dengan kasus rekaan, belum diuji di Gemini atau ChatGPT. B
 | 9.8 | [Persiapan observasi atau supervisi kelas](skills/guru-9-8-siap-supervisi) | Membantu guru bersiap menghadapi observasi atau supervisi kelas lewat simulasi pertanyaan dan daftar cek persiapan. | [Claude/ChatGPT](unduhan/100-skill-guru/hari-03/guru-9-8-siap-supervisi.zip) · [Gemini](unduhan/100-skill-guru/hari-03/guru-9-8-siap-supervisi-gemini.zip) · [Teks](unduhan/100-skill-guru/hari-03/guru-9-8-siap-supervisi-salin-tempel.txt) |
 | 10.1 | [Prompt jelas untuk guru](skills/guru-10-1-prompt-jelas) | Membantu guru mengubah permintaan singkat ke AI menjadi prompt yang jelas dengan lima bagian (peran, tugas, penerima, gaya, susunan). | [Claude/ChatGPT](unduhan/100-skill-guru/hari-01/guru-10-1-prompt-jelas.zip) · [Gemini](unduhan/100-skill-guru/hari-01/guru-10-1-prompt-jelas-gemini.zip) · [Teks](unduhan/100-skill-guru/hari-01/guru-10-1-prompt-jelas-salin-tempel.txt) |
 | 10.9 | [Rancangan projek kokurikuler lintas mapel](skills/guru-10-9-projek-kokurikuler) | Membantu guru merancang projek kokurikuler lintas mata pelajaran dengan tema lokal, peran tiap mapel, dan jadwal yang jumlah jamnya cocok. | [Claude/ChatGPT](unduhan/100-skill-guru/hari-07/guru-10-9-projek-kokurikuler.zip) · [Gemini](unduhan/100-skill-guru/hari-07/guru-10-9-projek-kokurikuler-gemini.zip) · [Teks](unduhan/100-skill-guru/hari-07/guru-10-9-projek-kokurikuler-salin-tempel.txt) |
+
+## Skill lainnya
+
+| Skill | Deskripsi |
+|---|---|
+| [konten-instagram-natural](skills/konten-instagram-natural) | Membuat konten Instagram (Reels, Stories, carousel, caption) yang natural dan otentik: hook 3 detik, storytelling personal, daily footage, dan editing yang tidak tampak diedit. |
+| [remotion-cutout-explainer](skills/remotion-cutout-explainer) | Membuat video animasi explainer bergaya kliping kertas (*paper cutout*) lucu dengan Remotion.dev (React), pemrosesan aset stiker fisik, tipografi Comic Sans, Voice Over Gemini TTS (`gemini-3.8-flash-tts`), SFX komik sintetis, dan layout safe zone Instagram Reels. |
 
 ## Cara pakai
 
