@@ -1,4 +1,4 @@
-# Guru Jago AI
+# Guru Melek AI
 
 Skill AI siap pakai untuk guru Indonesia: menyusun modul ajar, membuat soal, memeriksa jawaban, sampai mengurus administrasi. Unduh, pasang di Claude, ChatGPT, atau Gemini, lalu sesuaikan dengan kelas Anda.
 
